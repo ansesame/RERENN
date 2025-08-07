@@ -1,0 +1,4 @@
+No funcionó lo de gtrends
+
+Se hacen modificaciones manuales a 202506_BASE_COMPLETA_24T4_filter.xlsx
+> Elimino hoja3 que tiene una gráfica.
